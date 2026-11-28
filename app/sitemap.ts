@@ -12,6 +12,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/divisions",
     "/founder",
     "/gallery",
+    "/hisab-khata/terms",
     "/media",
     "/news",
     "/partners",
