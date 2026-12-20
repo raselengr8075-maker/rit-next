@@ -39,7 +39,8 @@ const structuredData = {
   alternateName: "রেলবন্ধু গোপনীয়তা নীতি",
   url: canonicalUrl,
   inLanguage: ["bn-BD", "en"],
-  dateModified: "2026-11-22",
+  datePublished: "2026-11-22",
+  dateModified: "2026-12-20",
   isPartOf: {
     "@type": "WebSite",
     name: "Rasel Innovation & Technology",
