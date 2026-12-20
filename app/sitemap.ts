@@ -20,6 +20,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/privacy",
     "/railbondhu/delete-account",
     "/railbondhu/privacy-policy",
+    "/railbondhu/terms-of-service",
     "/projects",
     "/research",
     "/resources",

@@ -48,6 +48,9 @@ export default function RailBondhuApplicationPage() {
               />
             </p>
             <div className="hero-actions">
+              <Link className="site-button" href="/railbondhu/terms-of-service">
+                <BilingualText en="Read Terms of Service" bn="পরিষেবার শর্তাবলি পড়ুন" />
+              </Link>
               <Link className="site-button" href="/railbondhu/delete-account">
                 <BilingualText en="Request account and data deletion" bn="অ্যাকাউন্ট ও ডেটা মুছতে অনুরোধ করুন" />
               </Link>
