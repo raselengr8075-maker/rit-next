@@ -76,6 +76,7 @@ export default async function CorporateFooter() {
             <div>
               <Link href="/privacy"><BilingualText en="Privacy" bn="গোপনীয়তা" /></Link>
               <Link href="/terms"><BilingualText en="Terms" bn="শর্তাবলি" /></Link>
+              <Link href="/railbondhu/delete-account"><BilingualText en="RailBondhu account deletion" bn="রেলবন্ধু অ্যাকাউন্ট মুছুন" /></Link>
               <Link href="/accessibility"><BilingualText en="Accessibility" bn="প্রবেশগম্যতা" /></Link>
               <Link href="/sitemap.xml"><BilingualText en="Sitemap" bn="সাইটম্যাপ" /></Link>
             </div>
